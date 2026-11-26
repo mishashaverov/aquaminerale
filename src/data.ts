@@ -10,7 +10,7 @@ export type Product = { id: string; slug: string; lineId: LineId; name: string; 
 type ProductData = { lines: Line[]; products: Product[]; skus: Sku[]; sources: Source[] }
 const productData = JSON.parse(rawProductData) as ProductData
 
-export const lines = productData.lines
+export const lines = productData.lines.map((line) => line.id === 'core' ? { ...line, name: 'Classic' } : line)
 export const products = productData.products
 export const skus = productData.skus
 export const sources = productData.sources
@@ -34,9 +34,20 @@ export const productCopy: Record<string, { hero: string; detail: string }> = {
   'active-strawberry-mint': { hero: 'Негазированная вода со вкусом клубники и мяты, витаминами группы B, калием и магнием.', detail: 'Active со вкусом клубники и мяты — негазированный вариант с сочетанием ягодной сладости и свежей мятной ноты. В составе указаны витамины группы B, калий и магний. Формат 0,5 л подходит для повседневного движения и прогулок.' },
 }
 
+export const productLifestyle: Record<string, string[]> = {
+  'core-sparkling': ['Поставить рядом во время рабочего перерыва', 'Подать к обеду', 'Открыть во время встречи с друзьями'],
+  'core-still': ['Взять с собой на прогулку', 'Поставить рядом во время рабочего перерыва', 'Положить в рюкзак для поездки'],
+  'juicy-lemon': ['Взять с собой на прогулку', 'Открыть во время рабочего перерыва', 'Подать к обеду'],
+  'juicy-citrus': ['Открыть во время встречи с друзьями', 'Подать к обеду', 'Взять с собой в дорогу'],
+  'active-citrus': ['Положить в рюкзак для поездки', 'Взять с собой на прогулку', 'Открыть во время любительской активности'],
+  'active-lime-mint': ['Взять с собой на прогулку', 'Поставить рядом во время рабочего перерыва', 'Положить в рюкзак для поездки'],
+  'active-strawberry-mint': ['Открыть во время встречи с друзьями', 'Подать к обеду', 'Взять с собой на прогулку'],
+}
+
 export function formatVolume(volumeMl: number) { return `${volumeMl / 1000}`.replace('.', ',') + ' л' }
 export function getLine(id: string) { return lines.find((line) => line.id === id) }
 export function getProduct(id: string) { return products.find((product) => product.id === id) }
 export function getSku(id: string) { return skus.find((sku) => sku.id === id) }
 export function getSource(id: string) { return sources.find((source) => source.id === id) }
 export function getProductCopy(id: string) { return productCopy[id] ?? { hero: '', detail: '' } }
+export function getProductLifestyle(id: string) { return productLifestyle[id] ?? [] }
