@@ -1,0 +1,442 @@
+{
+  "schemaVersion": "1.0",
+  "dataset": "Aqua Minerale product content",
+  "generatedAt": "2026-11-25",
+  "purpose": "Machine-readable content layer for the Codex UX prototype; not an approved product label or production catalog.",
+  "counts": {
+    "lines": 3,
+    "products": 7,
+    "skus": 14
+  },
+  "verificationPolicy": {
+    "preliminary_customer_confirmed": "Рабочий ассортимент, согласованный в предыдущем обсуждении; не подтверждает текущее наличие у ритейлера.",
+    "retailer_observed": "Значение или SKU наблюдались в публичной карточке ритейлера; требуется сверка с актуальной этикеткой для финальной публикации.",
+    "retailer_observed_range": "Публичная карточка дает диапазон; его нельзя показывать как точное значение конкретного SKU.",
+    "retailer_observed_conflict": "Публичные карточки ритейлеров расходятся; значение не публиковать до сверки.",
+    "official_source_observed": "Утверждение найдено на официальной странице PepsiCo.",
+    "needs_pepsico_confirmation": "Недостаточно надежного публичного подтверждения для финальной публикации.",
+    "not_verified": "Подтверждение в доступных источниках не найдено."
+  },
+  "sources": [
+    {
+      "id": "evian_750ml",
+      "publisher": "Evian",
+      "title": "750 ml product page",
+      "url": "https://www.evian.com/en_us/natural-spring-water/bottled-water/750ml",
+      "sourceType": "reference",
+      "checkedAt": "2026-11-25",
+      "status": "reference_only",
+      "notes": "Используется только как UX-референс структуры продуктовой страницы."
+    },
+    {
+      "id": "pepsico_company_history",
+      "publisher": "PepsiCo",
+      "title": "О компании / История PepsiCo в России",
+      "url": "https://www.pepsico.ru/%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8/%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8",
+      "sourceType": "official_company_page",
+      "checkedAt": "2026-11-25",
+      "status": "official_source_observed",
+      "notes": "На странице указано, что в 1995 году в России появился бренд питьевой воды Aqua Minerale."
+    },
+    {
+      "id": "eco_landing",
+      "publisher": "Aqua Minerale",
+      "title": "ECO landing page",
+      "url": "https://aquaminerale.ru/eco",
+      "sourceType": "existing_public_landing",
+      "checkedAt": "2026-11-25",
+      "status": "public_target_observed",
+      "notes": "В прототипе используется как внешняя ссылка; содержимое не реконструируется."
+    },
+    {
+      "id": "magnit_core_sparkling_500",
+      "publisher": "Магнит",
+      "title": "Aqua Minerale газированная 500 мл",
+      "url": "https://magnit.ru/product/1000273123-voda_aqua_minerale_pitevaya_gazirovannaya_500ml",
+      "sourceType": "retailer_product_page",
+      "checkedAt": "2026-11-25",
+      "status": "retailer_observed",
+      "appliesToSkuIds": ["core-sparkling-500"],
+      "notes": "Карточка ритейлера подтверждает название/тип и использовалась в предыдущем обсуждении для диапазона минерализации."
+    },
+    {
+      "id": "lenta_core_still_500",
+      "publisher": "Лента",
+      "title": "Aqua Minerale негазированная 500 мл",
+      "url": "https://lenta.com/product/voda-pitevaya-negazirovannaya-voda-pet-rossiya-05l-499256/",
+      "sourceType": "retailer_product_page",
+      "checkedAt": "2026-11-25",
+      "status": "retailer_observed",
+      "appliesToSkuIds": ["core-still-500"],
+      "notes": "Карточка ритейлера подтверждает негазированный тип и нулевую пищевую ценность в наблюдаемой карточке."
+    },
+    {
+      "id": "kuper_core_still_1000",
+      "publisher": "Купер",
+      "title": "Aqua Minerale негазированная 1 л",
+      "url": "https://business.kuper.ru/products/15295450-voda-aqua-minerale-negazirovannaya-1-l-2853979",
+      "sourceType": "retailer_product_page",
+      "checkedAt": "2026-11-25",
+      "status": "retailer_observed",
+      "appliesToSkuIds": ["core-still-1000"],
+      "notes": "В карточке наблюдаются 13 ккал и 3,1 г углеводов на 100 г; это конфликтует с нулевой пищевой ценностью в другой карточке и не должно публиковаться без сверки."
+    },
+    {
+      "id": "lenta_juicy_lemon_500",
+      "publisher": "Лента",
+      "title": "Aqua Minerale Juicy Лимон 500 мл",
+      "url": "https://lenta.com/product/voda-pitevaya-juicy-limon-negaz-pet-rossiya-05l-499399/",
+      "sourceType": "retailer_product_page",
+      "checkedAt": "2026-11-25",
+      "status": "retailer_observed",
+      "appliesToSkuIds": ["juicy-lemon-500"]
+    },
+    {
+      "id": "lenta_juicy_citrus_500",
+      "publisher": "Лента",
+      "title": "Aqua Minerale Juicy Цитрус 500 мл",
+      "url": "https://lenta.com/product/voda-pitevaya-juicy-citrus-gaz-pet-rossiya-05l-692859/",
+      "sourceType": "retailer_product_page",
+      "checkedAt": "2026-11-25",
+      "status": "retailer_observed",
+      "appliesToSkuIds": ["juicy-citrus-500"],
+      "notes": "В предыдущем обсуждении зафиксировано наличие E110 и обязательного предупреждения; сверить с актуальной этикеткой перед публикацией."
+    },
+    {
+      "id": "lenta_active_citrus_500",
+      "publisher": "Лента",
+      "title": "Aqua Minerale Active Цитрус 500 мл",
+      "url": "https://lenta.com/product/voda-pitevaya-active-citrus-negaz-pet-rossiya-05l-531755/",
+      "sourceType": "retailer_product_page",
+      "checkedAt": "2026-11-25",
+      "status": "retailer_observed",
+      "appliesToSkuIds": ["active-citrus-500"],
+      "notes": "Карточка указывает негазированный тип, 20 ккал и наличие витаминов группы B, калия и магния; количественный состав витаминов не указан."
+    },
+    {
+      "id": "kuper_active_citrus_1000",
+      "publisher": "Купер",
+      "title": "Aqua Minerale Active Цитрус 1 л",
+      "url": "https://kuper.ru/alleya/voda-aromatizirovannaya-pitievaya-aqua-minerale-active-tsitrus-negazirovannaya-1-l",
+      "sourceType": "retailer_product_page",
+      "checkedAt": "2026-11-25",
+      "status": "retailer_observed",
+      "appliesToSkuIds": ["active-citrus-1000"],
+      "notes": "Используется только как публичное наблюдение SKU; финальную маркировку сверить с упаковкой."
+    },
+    {
+      "id": "lenta_active_lime_mint_500",
+      "publisher": "Лента",
+      "title": "Aqua Minerale Active Лайм и мята 500 мл",
+      "url": "https://lenta.com/product/napitok-bezalkogolnyjj-aktiv-so-vkusom-lajjm-i-myata-negaz-pet-rossiya-05l-895030/",
+      "sourceType": "retailer_product_page",
+      "checkedAt": "2026-11-25",
+      "status": "retailer_observed",
+      "appliesToSkuIds": ["active-lime-mint-500"]
+    },
+    {
+      "id": "lenta_active_strawberry_mint_500",
+      "publisher": "Лента",
+      "title": "Aqua Minerale Active Клубника и мята 500 мл",
+      "url": "https://lenta.com/product/napitok-bezalkogolnyjj-aktiv-negaz-so-vkusom-klubnika-i-myata-pet-rossiya-05l-733961/",
+      "sourceType": "retailer_product_page",
+      "checkedAt": "2026-11-25",
+      "status": "retailer_observed",
+      "appliesToSkuIds": ["active-strawberry-mint-500"]
+    }
+  ],
+  "lines": [
+    {
+      "id": "core",
+      "slug": "core",
+      "name": "Core",
+      "summary": "Классическая линейка: газированная и негазированная вода.",
+      "productIds": ["core-sparkling", "core-still"],
+      "infographicMode": "mineral_composition_ranges",
+      "status": "preliminary_customer_confirmed",
+      "sourceRefs": ["magnit_core_sparkling_500", "lenta_core_still_500", "kuper_core_still_1000"]
+    },
+    {
+      "id": "juicy",
+      "slug": "juicy",
+      "name": "Juicy",
+      "summary": "Вкусовая линейка с лимонным и цитрусовым вариантами.",
+      "productIds": ["juicy-lemon", "juicy-citrus"],
+      "infographicMode": "flavor_and_nutrition",
+      "status": "preliminary_customer_confirmed",
+      "sourceRefs": ["lenta_juicy_lemon_500", "lenta_juicy_citrus_500"]
+    },
+    {
+      "id": "active",
+      "slug": "active",
+      "name": "Active",
+      "summary": "Вкусовая линейка с вариантами Цитрус, Лайм и мята, Клубника и мята.",
+      "productIds": ["active-citrus", "active-lime-mint", "active-strawberry-mint"],
+      "infographicMode": "vitamins_and_minerals_presence_only",
+      "status": "preliminary_customer_confirmed",
+      "sourceRefs": ["lenta_active_citrus_500", "kuper_active_citrus_1000", "lenta_active_lime_mint_500", "lenta_active_strawberry_mint_500"]
+    }
+  ],
+  "products": [
+    {
+      "id": "core-sparkling",
+      "slug": "sparkling",
+      "lineId": "core",
+      "name": "Газированная",
+      "flavor": null,
+      "carbonation": {
+        "value": "Газированная",
+        "status": "retailer_observed",
+        "sourceRefs": ["magnit_core_sparkling_500"]
+      },
+      "summary": "Классическая газированная вода Aqua Minerale.",
+      "description": "Фактически подтвержденные поля: тип газирования, объемы и диапазоны минерального состава.",
+      "assortment": {
+        "volumeMl": [500, 1000, 1500, 2000],
+        "status": "preliminary_customer_confirmed",
+        "sourceRefs": ["magnit_core_sparkling_500"]
+      },
+      "composition": {
+        "summary": "Публичные карточки содержат диапазон общей минерализации и отдельных минеральных компонентов.",
+        "status": "retailer_observed_range",
+        "sourceRefs": ["magnit_core_sparkling_500", "kuper_core_still_1000"],
+        "publishMode": "show_ranges_with_units_only",
+        "needsLabelCheck": true
+      },
+      "mineralClaims": [
+        {"key": "totalMineralization", "value": "0.05–0.5", "unit": "g/L", "status": "retailer_observed_range", "sourceRefs": ["magnit_core_sparkling_500", "kuper_core_still_1000"]},
+        {"key": "potassium", "value": "0.1–10", "unit": "mg/L", "status": "retailer_observed_range", "sourceRefs": ["kuper_core_still_1000"]},
+        {"key": "calcium", "value": "0.1–30", "unit": "mg/L", "status": "retailer_observed_range", "sourceRefs": ["kuper_core_still_1000"]},
+        {"key": "magnesium", "value": "0.1–20", "unit": "mg/L", "status": "retailer_observed_range", "sourceRefs": ["kuper_core_still_1000"]},
+        {"key": "sodium", "value": "0.1–50", "unit": "mg/L", "status": "retailer_observed_range", "sourceRefs": ["kuper_core_still_1000"]}
+      ],
+      "nutrition": {
+        "per100g": null,
+        "status": "not_verified",
+        "sourceRefs": [],
+        "publishMode": "hide_until_label_check"
+      },
+      "retailerLinks": [{"sourceRef": "magnit_core_sparkling_500", "appliesToSkuIds": ["core-sparkling-500"], "status": "retailer_page_observed_not_availability_guarantee"}],
+      "skuIds": ["core-sparkling-500", "core-sparkling-1000", "core-sparkling-1500", "core-sparkling-2000"],
+      "faq": [
+        {"question": "Какие объемы доступны для этого продукта?", "answerTemplate": "Доступные в рабочем ассортименте объемы: 0,5 / 1 / 1,5 / 2 л.", "status": "preliminary_customer_confirmed"},
+        {"question": "Газированная или негазированная эта вода?", "answerTemplate": "Газированная.", "status": "retailer_observed", "sourceRefs": ["magnit_core_sparkling_500"]},
+        {"question": "Где можно приобрести продукт?", "answerTemplate": "Ссылки на наблюдаемые карточки ритейлеров указаны в блоке «Где купить»; наличие нужно проверить на стороне ритейлера.", "status": "retailer_observed", "sourceRefs": ["magnit_core_sparkling_500"]},
+        {"question": "Где найти информацию о составе?", "answerTemplate": "Диапазоны минерального состава доступны в JSON, но финальные значения нужно сверить с актуальной этикеткой.", "status": "needs_pepsico_confirmation", "sourceRefs": ["magnit_core_sparkling_500", "kuper_core_still_1000"]}
+      ],
+      "relatedProductIds": ["core-still", "juicy-lemon", "active-citrus"]
+    },
+    {
+      "id": "core-still",
+      "slug": "still",
+      "lineId": "core",
+      "name": "Негазированная",
+      "flavor": null,
+      "carbonation": {
+        "value": "Негазированная",
+        "status": "retailer_observed",
+        "sourceRefs": ["lenta_core_still_500", "kuper_core_still_1000"]
+      },
+      "summary": "Классическая негазированная вода Aqua Minerale.",
+      "description": "Фактически подтвержденные поля: тип газирования, объемы и диапазоны минерального состава.",
+      "assortment": {
+        "volumeMl": [500, 1000, 1500, 2000],
+        "status": "preliminary_customer_confirmed",
+        "sourceRefs": ["lenta_core_still_500", "kuper_core_still_1000"]
+      },
+      "composition": {
+        "summary": "Публичные карточки содержат диапазон общей минерализации и отдельных минеральных компонентов.",
+        "status": "retailer_observed_range",
+        "sourceRefs": ["lenta_core_still_500", "kuper_core_still_1000"],
+        "publishMode": "show_ranges_with_units_only",
+        "needsLabelCheck": true
+      },
+      "mineralClaims": [
+        {"key": "totalMineralization", "value": "0.05–0.5", "unit": "g/L", "status": "retailer_observed_range", "sourceRefs": ["kuper_core_still_1000"]},
+        {"key": "potassium", "value": "0.1–10", "unit": "mg/L", "status": "retailer_observed_range", "sourceRefs": ["kuper_core_still_1000"]},
+        {"key": "calcium", "value": "0.1–30", "unit": "mg/L", "status": "retailer_observed_range", "sourceRefs": ["kuper_core_still_1000"]},
+        {"key": "magnesium", "value": "0.1–20", "unit": "mg/L", "status": "retailer_observed_range", "sourceRefs": ["kuper_core_still_1000"]},
+        {"key": "sodium", "value": "0.1–50", "unit": "mg/L", "status": "retailer_observed_range", "sourceRefs": ["kuper_core_still_1000"]}
+      ],
+      "nutrition": {
+        "per100g": {
+          "energyKcal": {"value": 0, "status": "retailer_observed_conflict", "sourceRefs": ["lenta_core_still_500", "kuper_core_still_1000"]},
+          "carbohydratesG": {"value": 0, "status": "retailer_observed_conflict", "sourceRefs": ["lenta_core_still_500", "kuper_core_still_1000"]}
+        },
+        "conflictingObservation": {"energyKcal": 13, "carbohydratesG": 3.1, "unitBasis": "per100g", "status": "retailer_observed_conflict", "sourceRefs": ["kuper_core_still_1000"]},
+        "status": "retailer_observed_conflict",
+        "publishMode": "hide_until_label_check",
+        "note": "Лента показывает нулевую пищевую ценность; Купер показывает 13 ккал и 3,1 г углеводов. Не выбирать одно значение без сверки с этикеткой."
+      },
+      "retailerLinks": [
+        {"sourceRef": "lenta_core_still_500", "appliesToSkuIds": ["core-still-500"], "status": "retailer_page_observed_not_availability_guarantee"},
+        {"sourceRef": "kuper_core_still_1000", "appliesToSkuIds": ["core-still-1000"], "status": "retailer_page_observed_not_availability_guarantee"}
+      ],
+      "skuIds": ["core-still-500", "core-still-1000", "core-still-1500", "core-still-2000"],
+      "faq": [
+        {"question": "Какие объемы доступны для этого продукта?", "answerTemplate": "Доступные в рабочем ассортименте объемы: 0,5 / 1 / 1,5 / 2 л.", "status": "preliminary_customer_confirmed"},
+        {"question": "Газированная или негазированная эта вода?", "answerTemplate": "Негазированная.", "status": "retailer_observed", "sourceRefs": ["lenta_core_still_500", "kuper_core_still_1000"]},
+        {"question": "Где можно приобрести продукт?", "answerTemplate": "Ссылки на наблюдаемые карточки ритейлеров указаны в блоке «Где купить»; наличие нужно проверить на стороне ритейлера.", "status": "retailer_observed", "sourceRefs": ["lenta_core_still_500", "kuper_core_still_1000"]},
+        {"question": "Где найти информацию о составе?", "answerTemplate": "Диапазоны минерального состава доступны в JSON, но финальные значения и пищевая ценность требуют сверки с актуальной этикеткой.", "status": "needs_pepsico_confirmation", "sourceRefs": ["lenta_core_still_500", "kuper_core_still_1000"]}
+      ],
+      "relatedProductIds": ["core-sparkling", "juicy-lemon", "active-citrus"]
+    },
+    {
+      "id": "juicy-lemon",
+      "slug": "lemon",
+      "lineId": "juicy",
+      "name": "Лимон",
+      "flavor": "Лимон",
+      "carbonation": {"value": "Негазированная", "status": "retailer_observed", "sourceRefs": ["lenta_juicy_lemon_500"]},
+      "summary": "Негазированный вариант Juicy со вкусом лимона.",
+      "description": "Публично наблюдаемые признаки: вкус лимона, негазированный тип и наличие концентрированных соков в опубликованном составе.",
+      "assortment": {"volumeMl": [500], "status": "preliminary_customer_confirmed", "sourceRefs": ["lenta_juicy_lemon_500"]},
+      "composition": {"summary": "Концентрированные соки; полный перечень ингредиентов не переносить без сверки с этикеткой.", "status": "retailer_observed", "sourceRefs": ["lenta_juicy_lemon_500"], "publishMode": "show_summary_only", "needsLabelCheck": true},
+      "nutrition": {"per100g": {"energyKcal": {"value": 13, "status": "retailer_observed", "sourceRefs": ["lenta_juicy_lemon_500"]}, "carbohydratesG": {"value": 3.1, "status": "retailer_observed", "sourceRefs": ["lenta_juicy_lemon_500"]}}, "status": "retailer_observed", "publishMode": "show_with_source_status", "needsLabelCheck": true},
+      "retailerLinks": [{"sourceRef": "lenta_juicy_lemon_500", "appliesToSkuIds": ["juicy-lemon-500"], "status": "retailer_page_observed_not_availability_guarantee"}],
+      "skuIds": ["juicy-lemon-500"],
+      "faq": [
+        {"question": "Какие объемы доступны для этого продукта?", "answerTemplate": "0,5 л в рабочем ассортименте.", "status": "preliminary_customer_confirmed"},
+        {"question": "Газированная или негазированная эта вода?", "answerTemplate": "Негазированная.", "status": "retailer_observed", "sourceRefs": ["lenta_juicy_lemon_500"]},
+        {"question": "Где можно приобрести продукт?", "answerTemplate": "Открытая карточка Ленты указана как источник; наличие нужно проверить у ритейлера.", "status": "retailer_observed", "sourceRefs": ["lenta_juicy_lemon_500"]},
+        {"question": "Где найти информацию о составе?", "answerTemplate": "В публичном описании указаны концентрированные соки; полный состав сверяется по актуальной упаковке.", "status": "needs_pepsico_confirmation", "sourceRefs": ["lenta_juicy_lemon_500"]}
+      ],
+      "relatedProductIds": ["juicy-citrus", "core-still", "active-lime-mint"]
+    },
+    {
+      "id": "juicy-citrus",
+      "slug": "citrus",
+      "lineId": "juicy",
+      "name": "Цитрус",
+      "flavor": "Цитрус",
+      "carbonation": {"value": "Газированная", "status": "retailer_observed", "sourceRefs": ["lenta_juicy_citrus_500"]},
+      "summary": "Газированный вариант Juicy со вкусом цитруса.",
+      "description": "Публично наблюдаемые признаки: вкус цитруса, газированный тип и наличие концентрированных соков в опубликованном составе.",
+      "assortment": {"volumeMl": [500], "status": "preliminary_customer_confirmed", "sourceRefs": ["lenta_juicy_citrus_500"]},
+      "composition": {"summary": "Концентрированные соки; в опубликованном составе упоминается краситель E110.", "status": "retailer_observed", "sourceRefs": ["lenta_juicy_citrus_500"], "publishMode": "show_summary_with_label_warning_after_check", "needsLabelCheck": true, "labelWarning": "Предупреждение о возможном влиянии E110 на активность и внимание детей нужно сохранить только после сверки с актуальной маркировкой."},
+      "nutrition": {"per100g": {"energyKcal": {"value": 18, "status": "retailer_observed", "sourceRefs": ["lenta_juicy_citrus_500"]}, "carbohydratesG": {"value": 4.4, "status": "retailer_observed", "sourceRefs": ["lenta_juicy_citrus_500"]}}, "status": "retailer_observed", "publishMode": "show_with_source_status", "needsLabelCheck": true},
+      "retailerLinks": [{"sourceRef": "lenta_juicy_citrus_500", "appliesToSkuIds": ["juicy-citrus-500"], "status": "retailer_page_observed_not_availability_guarantee"}],
+      "skuIds": ["juicy-citrus-500"],
+      "faq": [
+        {"question": "Какие объемы доступны для этого продукта?", "answerTemplate": "0,5 л в рабочем ассортименте.", "status": "preliminary_customer_confirmed"},
+        {"question": "Газированная или негазированная эта вода?", "answerTemplate": "Газированная.", "status": "retailer_observed", "sourceRefs": ["lenta_juicy_citrus_500"]},
+        {"question": "Где можно приобрести продукт?", "answerTemplate": "Открытая карточка Ленты указана как источник; наличие нужно проверить у ритейлера.", "status": "retailer_observed", "sourceRefs": ["lenta_juicy_citrus_500"]},
+        {"question": "Где найти информацию о составе?", "answerTemplate": "Краткий состав и предупреждение по E110 требуют сверки с актуальной упаковкой.", "status": "needs_pepsico_confirmation", "sourceRefs": ["lenta_juicy_citrus_500"]}
+      ],
+      "relatedProductIds": ["juicy-lemon", "core-sparkling", "active-citrus"]
+    },
+    {
+      "id": "active-citrus",
+      "slug": "citrus",
+      "lineId": "active",
+      "name": "Цитрус",
+      "flavor": "Цитрус",
+      "carbonation": {"value": "Негазированная", "status": "retailer_observed", "sourceRefs": ["lenta_active_citrus_500", "kuper_active_citrus_1000"]},
+      "summary": "Негазированный вариант Active со вкусом цитруса.",
+      "description": "В публичных карточках указаны витамины группы B, калий и магний; это не является заявлением о физиологической пользе.",
+      "assortment": {"volumeMl": [500, 1000], "status": "preliminary_customer_confirmed", "sourceRefs": ["lenta_active_citrus_500", "kuper_active_citrus_1000"]},
+      "composition": {"summary": "Витамины группы B, соли калия и магния; точные количества в доступном обсуждении не подтверждены.", "status": "retailer_observed", "sourceRefs": ["lenta_active_citrus_500"], "publishMode": "show_presence_only", "needsLabelCheck": true},
+      "nutrition": {"per100g": {"energyKcal": {"value": 20, "status": "retailer_observed", "sourceRefs": ["lenta_active_citrus_500"]}, "carbohydratesG": {"value": 4.8, "status": "retailer_observed", "sourceRefs": ["lenta_active_citrus_500"]}}, "status": "retailer_observed", "publishMode": "show_with_source_status", "needsLabelCheck": true},
+      "retailerLinks": [
+        {"sourceRef": "lenta_active_citrus_500", "appliesToSkuIds": ["active-citrus-500"], "status": "retailer_page_observed_not_availability_guarantee"},
+        {"sourceRef": "kuper_active_citrus_1000", "appliesToSkuIds": ["active-citrus-1000"], "status": "retailer_page_observed_not_availability_guarantee"}
+      ],
+      "skuIds": ["active-citrus-500", "active-citrus-1000"],
+      "faq": [
+        {"question": "Какие объемы доступны для этого продукта?", "answerTemplate": "0,5 и 1 л в рабочем ассортименте.", "status": "preliminary_customer_confirmed"},
+        {"question": "Газированная или негазированная эта вода?", "answerTemplate": "Негазированная.", "status": "retailer_observed", "sourceRefs": ["lenta_active_citrus_500", "kuper_active_citrus_1000"]},
+        {"question": "Где можно приобрести продукт?", "answerTemplate": "Ссылки на наблюдаемые карточки ритейлеров указаны для 0,5 и 1 л; наличие нужно проверить у ритейлера.", "status": "retailer_observed", "sourceRefs": ["lenta_active_citrus_500", "kuper_active_citrus_1000"]},
+        {"question": "Где найти информацию о составе?", "answerTemplate": "Можно показать только наличие перечисленных компонентов; количества и полный состав требуют сверки с этикеткой.", "status": "needs_pepsico_confirmation", "sourceRefs": ["lenta_active_citrus_500"]}
+      ],
+      "relatedProductIds": ["active-lime-mint", "active-strawberry-mint", "juicy-citrus"]
+    },
+    {
+      "id": "active-lime-mint",
+      "slug": "lime-mint",
+      "lineId": "active",
+      "name": "Лайм и мята",
+      "flavor": "Лайм и мята",
+      "carbonation": {"value": "Негазированная", "status": "retailer_observed", "sourceRefs": ["lenta_active_lime_mint_500"]},
+      "summary": "Негазированный вариант Active со вкусом лайма и мяты.",
+      "description": "В публичных карточках указаны витамины группы B, калий и магний; это не является заявлением о физиологической пользе.",
+      "assortment": {"volumeMl": [500], "status": "preliminary_customer_confirmed", "sourceRefs": ["lenta_active_lime_mint_500"]},
+      "composition": {"summary": "Витамины группы B, соли калия и магния; точные количества не подтверждены.", "status": "retailer_observed", "sourceRefs": ["lenta_active_lime_mint_500"], "publishMode": "show_presence_only", "needsLabelCheck": true},
+      "nutrition": {"per100g": {"energyKcal": {"value": 12, "status": "retailer_observed", "sourceRefs": ["lenta_active_lime_mint_500"]}, "carbohydratesG": {"value": 3, "status": "retailer_observed", "sourceRefs": ["lenta_active_lime_mint_500"]}}, "status": "retailer_observed", "publishMode": "show_with_source_status", "needsLabelCheck": true},
+      "retailerLinks": [{"sourceRef": "lenta_active_lime_mint_500", "appliesToSkuIds": ["active-lime-mint-500"], "status": "retailer_page_observed_not_availability_guarantee"}],
+      "skuIds": ["active-lime-mint-500"],
+      "faq": [
+        {"question": "Какие объемы доступны для этого продукта?", "answerTemplate": "0,5 л в рабочем ассортименте.", "status": "preliminary_customer_confirmed"},
+        {"question": "Газированная или негазированная эта вода?", "answerTemplate": "Негазированная.", "status": "retailer_observed", "sourceRefs": ["lenta_active_lime_mint_500"]},
+        {"question": "Где можно приобрести продукт?", "answerTemplate": "Открытая карточка Ленты указана как источник; наличие нужно проверить у ритейлера.", "status": "retailer_observed", "sourceRefs": ["lenta_active_lime_mint_500"]},
+        {"question": "Где найти информацию о составе?", "answerTemplate": "Можно показать только наличие перечисленных компонентов; полный состав требует сверки с этикеткой.", "status": "needs_pepsico_confirmation", "sourceRefs": ["lenta_active_lime_mint_500"]}
+      ],
+      "relatedProductIds": ["active-citrus", "active-strawberry-mint", "juicy-lemon"]
+    },
+    {
+      "id": "active-strawberry-mint",
+      "slug": "strawberry-mint",
+      "lineId": "active",
+      "name": "Клубника и мята",
+      "flavor": "Клубника и мята",
+      "carbonation": {"value": "Негазированная", "status": "retailer_observed", "sourceRefs": ["lenta_active_strawberry_mint_500"]},
+      "summary": "Негазированный вариант Active со вкусом клубники и мяты.",
+      "description": "В публичных карточках указаны витамины группы B, калий и магний; это не является заявлением о физиологической пользе.",
+      "assortment": {"volumeMl": [500], "status": "preliminary_customer_confirmed", "sourceRefs": ["lenta_active_strawberry_mint_500"]},
+      "composition": {"summary": "Витамины группы B, соли калия и магния; точные количества не подтверждены.", "status": "retailer_observed", "sourceRefs": ["lenta_active_strawberry_mint_500"], "publishMode": "show_presence_only", "needsLabelCheck": true},
+      "nutrition": {"per100g": {"energyKcal": {"value": 18, "status": "retailer_observed", "sourceRefs": ["lenta_active_strawberry_mint_500"]}, "carbohydratesG": {"value": 4.3, "status": "retailer_observed", "sourceRefs": ["lenta_active_strawberry_mint_500"]}}, "status": "retailer_observed", "publishMode": "show_with_source_status", "needsLabelCheck": true},
+      "retailerLinks": [{"sourceRef": "lenta_active_strawberry_mint_500", "appliesToSkuIds": ["active-strawberry-mint-500"], "status": "retailer_page_observed_not_availability_guarantee"}],
+      "skuIds": ["active-strawberry-mint-500"],
+      "faq": [
+        {"question": "Какие объемы доступны для этого продукта?", "answerTemplate": "0,5 л в рабочем ассортименте.", "status": "preliminary_customer_confirmed"},
+        {"question": "Газированная или негазированная эта вода?", "answerTemplate": "Негазированная.", "status": "retailer_observed", "sourceRefs": ["lenta_active_strawberry_mint_500"]},
+        {"question": "Где можно приобрести продукт?", "answerTemplate": "Открытая карточка Ленты указана как источник; наличие нужно проверить у ритейлера.", "status": "retailer_observed", "sourceRefs": ["lenta_active_strawberry_mint_500"]},
+        {"question": "Где найти информацию о составе?", "answerTemplate": "Можно показать только наличие перечисленных компонентов; полный состав требует сверки с этикеткой.", "status": "needs_pepsico_confirmation", "sourceRefs": ["lenta_active_strawberry_mint_500"]}
+      ],
+      "relatedProductIds": ["active-citrus", "active-lime-mint", "juicy-citrus"]
+    }
+  ],
+  "skus": [
+    {"id": "core-sparkling-500", "productId": "core-sparkling", "volumeMl": 500, "volumeLabel": "0,5 л", "assortmentStatus": "preliminary_customer_confirmed", "retailerEvidenceRefs": ["magnit_core_sparkling_500"], "packshot": {"value": null, "status": "placeholder"}},
+    {"id": "core-sparkling-1000", "productId": "core-sparkling", "volumeMl": 1000, "volumeLabel": "1 л", "assortmentStatus": "preliminary_customer_confirmed", "retailerEvidenceRefs": [], "packshot": {"value": null, "status": "placeholder"}},
+    {"id": "core-sparkling-1500", "productId": "core-sparkling", "volumeMl": 1500, "volumeLabel": "1,5 л", "assortmentStatus": "preliminary_customer_confirmed", "retailerEvidenceRefs": [], "packshot": {"value": null, "status": "placeholder"}},
+    {"id": "core-sparkling-2000", "productId": "core-sparkling", "volumeMl": 2000, "volumeLabel": "2 л", "assortmentStatus": "preliminary_customer_confirmed", "retailerEvidenceRefs": [], "packshot": {"value": null, "status": "placeholder"}},
+    {"id": "core-still-500", "productId": "core-still", "volumeMl": 500, "volumeLabel": "0,5 л", "assortmentStatus": "preliminary_customer_confirmed", "retailerEvidenceRefs": ["lenta_core_still_500"], "packshot": {"value": null, "status": "placeholder"}},
+    {"id": "core-still-1000", "productId": "core-still", "volumeMl": 1000, "volumeLabel": "1 л", "assortmentStatus": "preliminary_customer_confirmed", "retailerEvidenceRefs": ["kuper_core_still_1000"], "packshot": {"value": null, "status": "placeholder"}},
+    {"id": "core-still-1500", "productId": "core-still", "volumeMl": 1500, "volumeLabel": "1,5 л", "assortmentStatus": "preliminary_customer_confirmed", "retailerEvidenceRefs": [], "packshot": {"value": null, "status": "placeholder"}},
+    {"id": "core-still-2000", "productId": "core-still", "volumeMl": 2000, "volumeLabel": "2 л", "assortmentStatus": "preliminary_customer_confirmed", "retailerEvidenceRefs": [], "packshot": {"value": null, "status": "placeholder"}},
+    {"id": "juicy-lemon-500", "productId": "juicy-lemon", "volumeMl": 500, "volumeLabel": "0,5 л", "assortmentStatus": "preliminary_customer_confirmed", "retailerEvidenceRefs": ["lenta_juicy_lemon_500"], "packshot": {"value": null, "status": "placeholder"}},
+    {"id": "juicy-citrus-500", "productId": "juicy-citrus", "volumeMl": 500, "volumeLabel": "0,5 л", "assortmentStatus": "preliminary_customer_confirmed", "retailerEvidenceRefs": ["lenta_juicy_citrus_500"], "packshot": {"value": null, "status": "placeholder"}},
+    {"id": "active-citrus-500", "productId": "active-citrus", "volumeMl": 500, "volumeLabel": "0,5 л", "assortmentStatus": "preliminary_customer_confirmed", "retailerEvidenceRefs": ["lenta_active_citrus_500"], "packshot": {"value": null, "status": "placeholder"}},
+    {"id": "active-citrus-1000", "productId": "active-citrus", "volumeMl": 1000, "volumeLabel": "1 л", "assortmentStatus": "preliminary_customer_confirmed", "retailerEvidenceRefs": ["kuper_active_citrus_1000"], "packshot": {"value": null, "status": "placeholder"}},
+    {"id": "active-lime-mint-500", "productId": "active-lime-mint", "volumeMl": 500, "volumeLabel": "0,5 л", "assortmentStatus": "preliminary_customer_confirmed", "retailerEvidenceRefs": ["lenta_active_lime_mint_500"], "packshot": {"value": null, "status": "placeholder"}},
+    {"id": "active-strawberry-mint-500", "productId": "active-strawberry-mint", "volumeMl": 500, "volumeLabel": "0,5 л", "assortmentStatus": "preliminary_customer_confirmed", "retailerEvidenceRefs": ["lenta_active_strawberry_mint_500"], "packshot": {"value": null, "status": "placeholder"}}
+  ],
+  "legalAndEditorial": {
+    "brandHistory1995": {
+      "value": "В России бренд Aqua Minerale появился в 1995 году.",
+      "status": "official_source_observed",
+      "sourceRefs": ["pepsico_company_history"],
+      "publishMode": "allowed_with_source"
+    },
+    "privacyPolicy": {
+      "value": null,
+      "status": "not_verified",
+      "sourceRefs": [],
+      "publishMode": "placeholder_only",
+      "note": "Юридический текст должен предоставить и утвердить PepsiCo."
+    },
+    "manufacturerAndLegalEntity": {
+      "value": null,
+      "status": "not_verified",
+      "sourceRefs": [],
+      "publishMode": "do_not_publish"
+    },
+    "healthClaims": {
+      "value": null,
+      "status": "not_verified",
+      "sourceRefs": [],
+      "publishMode": "do_not_publish"
+    }
+  }
+}
+

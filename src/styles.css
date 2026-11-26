@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 8%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 42%;
+    --accent: 0 0% 95%;
+    --accent-foreground: 0 0% 8%;
+    --border: 0 0% 84%;
+    --input: 0 0% 76%;
+    --ring: 0 0% 8%;
+    --radius: 0.375rem;
+  }
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body { @apply m-0 bg-background text-foreground antialiased; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.5; }
+  a { @apply underline-offset-4; }
+  button, a, input, textarea { -webkit-tap-highlight-color: transparent; }
+  ::selection { background: #111; color: #fff; }
+}
+
+@layer components {
+  .container { @apply mx-auto w-full max-w-[1600px] px-4 md:px-12 lg:px-16; }
+  .brand-logo { @apply h-12 w-[132px] object-contain object-left; }
+  .footer-logo { @apply h-16 w-[176px]; }
+  .button-primary, .button-outline { @apply inline-flex h-10 items-center justify-center rounded-md border px-4 text-sm no-underline transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring; }
+  .button-primary { @apply border-foreground bg-foreground text-background hover:bg-foreground/90; }
+  .button-outline { @apply border-input bg-background hover:bg-accent; }
+  .placeholder { @apply relative grid min-h-52 place-items-center overflow-hidden border bg-muted text-muted-foreground; }
+  .placeholder > span { @apply text-5xl font-normal; }
+  .placeholder small { @apply absolute bottom-3 left-3 text-xs; }
+  .bottle-image { @apply h-[88%] w-[72%] object-contain object-center mix-blend-multiply; }
+}
+
+@media (max-width: 520px) {
+  h1 { overflow-wrap: anywhere; }
+}
