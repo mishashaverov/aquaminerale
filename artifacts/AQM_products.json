@@ -149,7 +149,7 @@
     {
       "id": "core",
       "slug": "core",
-      "name": "Core",
+      "name": "Classic",
       "summary": "Классическая линейка: газированная и негазированная вода.",
       "productIds": ["core-sparkling", "core-still"],
       "infographicMode": "mineral_composition_ranges",

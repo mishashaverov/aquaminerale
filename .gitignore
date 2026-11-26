@@ -6,6 +6,8 @@ dist.old-*/
 .env
 .env.*
 !.env.example
+
+# Local recovery and UX Hub exports are separate from this prototype.
 recovered/
 AQM_UX_Hub_recovery_*.zip
 AQM_UX_Project_Hub_*.zip

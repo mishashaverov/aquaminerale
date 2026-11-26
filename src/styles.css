@@ -34,6 +34,22 @@
   .placeholder > span { @apply text-5xl font-normal; }
   .placeholder small { @apply absolute bottom-3 left-3 text-xs; }
   .bottle-image { @apply h-[88%] w-[72%] object-contain object-center mix-blend-multiply; }
+  .history-hero { @apply border-b pb-16 md:pb-24; }
+  .history-visual { @apply relative flex min-h-[280px] items-center justify-center overflow-hidden border bg-muted p-8 md:min-h-[420px]; }
+  .history-visual-hero { @apply mt-16 min-h-[240px] md:min-h-[460px]; }
+  .history-visual-featured { @apply min-h-[360px] bg-foreground text-background md:min-h-[560px]; }
+  .history-visual-year { @apply relative z-10 text-[4rem] font-normal leading-none tracking-[-0.08em] md:text-[8rem]; }
+  .history-visual-hero .history-visual-year { @apply text-[3.5rem] md:text-[10rem]; }
+  .history-visual-featured .history-visual-year { @apply text-[6rem] md:text-[13rem]; }
+  .history-visual-name { @apply absolute bottom-6 left-6 text-lg md:text-2xl; }
+  .history-visual-line { @apply absolute left-8 right-8 top-1/2 border-t border-current; }
+  .history-event-year { @apply text-[4rem] font-normal leading-none tracking-[-0.08em] md:text-[7rem]; }
+  .history-event-year-featured { @apply text-[7rem] md:text-[13rem]; }
+  .history-event.visual-first .history-event-copy { @apply md:order-2; }
+  .history-event.visual-first .history-visual { @apply md:order-1; }
+  .history-featured-grid { @apply grid gap-8 bg-muted p-6 md:grid-cols-2 md:items-center md:gap-16 md:p-12; }
+  .history-reveal { @apply transition-all duration-700 ease-out; }
+  .history-reveal:not(.history-reveal-visible) { @apply translate-y-8 opacity-0; }
 }
 
 @media (max-width: 520px) {
