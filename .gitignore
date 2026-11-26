@@ -1,0 +1,12 @@
+node_modules
+node_modules.*
+dist.old-*/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+recovered/
+AQM_UX_Hub_recovery_*.zip
+AQM_UX_Project_Hub_*.zip
+Aqua_Minerale_UX_Hub.html
