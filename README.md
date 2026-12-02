@@ -9,6 +9,18 @@ npm install
 npm run dev
 ```
 
+## Исходник Project Hub
+
+Единственный исходник автономного хаба — `/Users/mshaverov/Downloads/Aqua_Minerale_UX_Hub_edited.html`.
+
+После правок в этом файле синхронизируйте копию для публикации командой:
+
+```bash
+npm run sync:hub
+```
+
+`npm run build:hub` использует тот же исходник и больше не пересобирает хаб из старого шаблона.
+
 Проверка production-сборки:
 
 ```bash
